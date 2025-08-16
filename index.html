@@ -6,31 +6,38 @@
     <title>Amazon Clone</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
 
-    </head>
-    <body>
-        <header>
-            <div class="navbar">
-                <div class="nav-logo border" >
-                    <div class="logo">
-                    </div>
-                </div>
-                <div class="nav-address border">
-                   <p class="deliver">Deliver to</p> 
-                   <div class="add-icon">
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+
+            <div class="nav-address border">
+                <p class="deliver">Deliver to</p> 
+                <div class="add-icon">
                     <i class="fa-solid fa-location-dot"></i>
-                   <p class="india">India</p>
-                   </div>
+                    <p class="india">India</p>
                 </div>
-                <div class="nav-search">
-                    <select>
-                        <option>All</option>
-                    </select>
-                    <input placeholder="Search Amazon.com" class="search-input">
-                    <div class="search-icon">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </div>
+            </div>
+
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon.com" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
+            </div>
+
+            <div class="nav-right">
                 <div class="lang border">
                     <div class="img">
                         <i class="fa-solid fa-globe"></i> 
@@ -39,25 +46,43 @@
                         </select>
                     </div>
                 </div>
-                <div class="nav-singin border">
-                    <p class="hello"><span>Hello, sign in </span></p>
+
+                <div class="nav-signin border">
+                    <p class="hello"><span>Hello, sign in</span></p>
                     <p class="account">Account & Lists</p>
                 </div>
+
                 <div class="return border">
-                    <p class="hello"><span>Return </span></p>
-                    <p class="account"> & Orders</p>
+                    <p class="hello"><span>Returns</span></p>
+                    <p class="account">& Orders</p>
                 </div>
-                 <div class="nav-cart border">
-                <i class="fa-solid fa-cart-shopping"></i> Cart
+
+                <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i> 
+                    <span class="cart-text">Cart</span>
+                </div>
             </div>
+        </div>
+
+        <!-- Mobile Search Bar -->
+        <div class="mobile-search">
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon.com" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
             </div>
-            <div>
-            <div class="panel ">
-                <div class="panel-all border">
+        </div>
+
+        <div class="panel">
+            <div class="panel-all border">
                 <i class="fa-solid fa-bars"></i>
                 All
             </div>
-            <div class="panel-options ">
+            <div class="panel-options">
                 <p class="border">Today's Deals</p>
                 <p class="border">Prime Video</p> 
                 <p class="border">Registry</p>
@@ -66,91 +91,89 @@
                 <p class="border">Sell</p> 
             </div>
             <div class="panel-deals border">
-                Shop deals in Electonics
-            </div>
-            </div>
-
-            </div>
-        </header>
-        <div class="hero-section">
-            <div class="hero-msg">
-                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a>Click here to go to amazon.in</a></p>
+                Shop deals in Electronics
             </div>
         </div>
-        <div class="shop-section">
-            
-            <div class="box1 box">
-                <div class="box-content">
-                    <h2>Clothes</h2>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-msg">
+            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a>Click here to go to amazon.in</a></p>
+        </div>
+    </div>
+
+    <div class="shop-section">
+        <div class="box1 box">
+            <div class="box-content">
+                <h2>Clothes</h2>
                 <div class="box-img" style="background-image: url('box1_image.jpg');"></div>
                 <p><a>See more</a></p>
-                </div>
             </div>
-
-            <div class="box2 box">
-                <div class="box-content">
-                    <h2>Health & Personal Care</h2>
-                <div class="box-img" style="background-image: url('box2_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-
-            <div class="box3 box">
-                <div class="box-content">
-                    <h2>Furniture</h2>
-                <div class="box-img" style="background-image: url('box3_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-
-            <div class="box4 box">
-                <div class="box-content">
-                    <h2>Mobiles</h2>
-                <div class="box-img" style="background-image: url('box4_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-
-            <div class="box5 box">
-                <div class="box-content">
-                    <h2>Beauty Products</h2>
-                <div class="box-img" style="background-image: url('box5_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-
-            <div class="box6 box">
-                <div class="box-content">
-                    <h2>Pet Care</h2>
-                <div class="box-img" style="background-image: url('box6_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-
-            <div class="box7 box">
-                <div class="box-content">
-                    <h2>New Arrival in Toys</h2>
-                <div class="box-img" style="background-image: url('box7_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-            
-            <div class="box8 box">
-                <div class="box-content">
-                    <h2>Discover Fashion Trends</h2>
-                <div class="box-img" style="background-image: url('box8_image.jpg');"></div>
-                <p><a>See more</a></p>
-                </div>
-            </div>
-           
         </div>
 
-        <footer>
-            <div class="foot-pannel1">
-                Back to Top
+        <div class="box2 box">
+            <div class="box-content">
+                <h2>Health & Personal Care</h2>
+                <div class="box-img" style="background-image: url('box2_image.jpg');"></div>
+                <p><a>See more</a></p>
             </div>
+        </div>
 
-            <div class="foot-pannel2">
+        <div class="box3 box">
+            <div class="box-content">
+                <h2>Furniture</h2>
+                <div class="box-img" style="background-image: url('box3_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+
+        <div class="box4 box">
+            <div class="box-content">
+                <h2>Mobiles</h2>
+                <div class="box-img" style="background-image: url('box4_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+
+        <div class="box5 box">
+            <div class="box-content">
+                <h2>Beauty Products</h2>
+                <div class="box-img" style="background-image: url('box5_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+
+        <div class="box6 box">
+            <div class="box-content">
+                <h2>Pet Care</h2>
+                <div class="box-img" style="background-image: url('box6_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+
+        <div class="box7 box">
+            <div class="box-content">
+                <h2>New Arrival in Toys</h2>
+                <div class="box-img" style="background-image: url('box7_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+        
+        <div class="box8 box">
+            <div class="box-content">
+                <h2>Discover Fashion Trends</h2>
+                <div class="box-img" style="background-image: url('box8_image.jpg');"></div>
+                <p><a>See more</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="foot-panel1">
+            Back to Top
+        </div>
+
+        <div class="foot-panel2">
             <ul>
                 <li>Get to Know Us</li>
                 <li><a href="#">Careers</a></li>
@@ -176,7 +199,7 @@
             </ul>
             <ul>
                 <li>Amazon Payment Products</li>
-                <li><a href="#">Amzon Business Card</a></li>
+                <li><a href="#">Amazon Business Card</a></li>
                 <li><a href="#">Shop with Points</a></li>
                 <li><a href="#">Reload Your Balance</a></li>
                 <li><a href="#">Amazon Currency Converter</a></li>
@@ -194,41 +217,29 @@
             </ul>
         </div>
 
+        <div class="foot-panel3">
+            <div class="logo"></div>
+        </div>
+
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of use</a>
+                <a>Privacy Notice</a>
+                <a>Consumer Health Data Privacy Disclosure</a>
+                <a>Your Ads Privacy Choices</a>
             </div>
-
-            <div class="foot-pannel3">
-                <div class="logo"></div>
+            <div class="copyright">
+                © 1996-2025, Amazon.com, Inc. or its affiliates
             </div>
+        </div>
 
-            <div class="foot-pannel4">
-                <div class="pages">
-                    <a>Conditions of use</a>
-                    <a>Privacy Notice</a>
-                    <a>Consumer Health Data Privacy Disclosure</a>
-                    <a>Your Ads Privacy Chocies</a>
-                </div>
-                <div class="copyright">
-                    © 1996-2025, Amazon.com, Inc. or its affiliates
-                </div>
+        <div class="foot-panel5">
+            <div class="profile"></div>
+            <div class="profile-text">
+                <p>I am Anurag Maurya, a student at NSUT, and I created this project solely for educational purposes</p>
+                <a href="https://www.linkedin.com/in/anurag-maurya-nsut" class="linkedin-text border">Connect with me on LinkedIn</a>
             </div>
-
-            <div class="foot-pannel5">
-                <div class="profile">
-
-                </div>
-                <div class="profile-text">
-                    <p> I am Anurag Maurya, a student at NSUT, and I created this project solely for educational purposes </p>
-                    <a href="https://www.linkedin.com/in/anurag-maurya-nsut" class="linkedin-text border">Connect with me on LinkedIn</a>
-
-                </div>
-            </div>
-           
-        </footer>
-
-
-    </body>
-
-
-
-
+        </div>
+    </footer>
+</body>
 </html>
